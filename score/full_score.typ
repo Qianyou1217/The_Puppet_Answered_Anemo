@@ -55,7 +55,7 @@
 
 #align(center)[
   #image(
-    "Images/Monogram.png",
+    "Images/device.png",
     width: 20%
   )
 ]
@@ -84,6 +84,7 @@
   [2], [Clarinets in B♭],
   [],  [Bass Clarinet in B♭],
   [2], [Bassoons],
+  [], [Contrabassoon],
   grid.cell(
     colspan: 2
     )[
@@ -111,7 +112,6 @@
     #v(0.45em)
   ],
   [],  [Harp],
-  [],  [Celesta],
   [],  [Strings],
 )
 
