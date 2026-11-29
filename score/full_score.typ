@@ -77,7 +77,7 @@
   ]
 ]
 
-#v(1fr)
+#v(0.5fr)
 
 #align(center)[
   #image(
