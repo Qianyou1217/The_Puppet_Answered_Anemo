@@ -124,10 +124,8 @@
     #v(0.45em)
   ],
   [], [Timpani],
-  [], [Tubular Bells],
   [], [Bass Drum],
   [], [Piatti],
-  [], [Suspended Cymbal],
   [], [Tam-tam],
   [], [Whip],
   grid.cell(
