@@ -5,12 +5,12 @@
 ## 前言
 本作品為非官方流浪者（原神）角色主題曲。以Creative Common Attribution 4.0 International（CC BY 4.0／姓名標示 4.0 國際）授權釋出。
 
-於配器方面參考了拉威爾的《庫普蘭之墓》、《為已逝公主的孔雀舞曲》和《達夫尼與克羅伊》
+於配器方面參考了拉威爾的《庫普蘭之墓》、《為已逝公主的孔雀舞曲》、《達夫尼與克羅伊》和《圓舞曲》
 
 ## Preface
 This piece is fan-made Wanderer charater theme. Licensed under Creative Common Attribution 4.0 International (CC BY 4.0).
 
-At Orchestration, I have get inspired by *Le Tombeau de Couperin* (Maurice Ravel), *Pavane pour une infante défunte*, and *Daphnis et Chloé*
+At Orchestration, I have get inspired by *Le Tombeau de Couperin* (Maurice Ravel), *Pavane pour une infante défunte*, *Daphnis et Chloé*, and *La Valse*
 
 ## Instrumentation 
 - Piccolo
